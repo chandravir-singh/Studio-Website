@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE STUDIO | Creative Spaces for Fashion & Design</title>
+    <style>
+        :root {
+            --primary: #000000;
+            --secondary: #f8f8f8;
+            --accent: #ff4d6d;
+            --text: #333333;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: var(--secondary);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 90%;
+            z-index: 100;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+        
+        .hero {
+            height: 100vh;
+            background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('studio-hero.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin-bottom: 40px;
+        }
+        
+        .btn {
+            background-color: var(--accent);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            background-color: #ff2d4d;
+            transform: translateY(-3px);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin: 80px 0 40px;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+        
+        .spaces-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 0 5%;
+            margin-bottom: 80px;
+        }
+        
+        .space-card {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        
+        .space-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .space-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .space-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: white;
+            padding: 20px;
+        }
+        
+        .space-info h3 {
+            margin: 0 0 10px;
+            font-size: 1.5rem;
+        }
+        
+        .catalog-section {
+            background-color: var(--secondary);
+            padding: 80px 5%;
+            text-align: center;
+        }
+        
+        .catalog-btn {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 50px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+        }
+        
+        .footer-col h3 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-col ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-col ul li a:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">LUMIÈRE</div>
+        <nav>
+            <ul>
+                <li><a href="#spaces">Spaces</a></li>
+                <li><a href="#catalog">Catalog</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#book">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h1>CURATED CREATIVE SPACES</h1>
+        <p>Designed for fashion brands, content creators, and designers, our studio offers 10+ curated setups perfect for bringing your artistic vision to life.</p>
+        <button class="btn">Explore Spaces</button>
+    </section>
+    
+    <section id="spaces">
+        <h2 class="section-title">OUR STUDIO SETUPS</h2>
+        <div class="spaces-grid">
+            <div class="space-card">
+                <img src="space1.jpg" alt="Minimalist White Space">
+                <div class="space-info">
+                    <h3>Minimalist White</h3>
+                    <p>Perfect for clean product shots and high-fashion editorials</p>
+                </div>
+            </div>
+            <div class="space-card">
+                <img src="space2.jpg" alt="Industrial Loft">
+                <div class="space-info">
+                    <h3>Industrial Loft</h3>
+                    <p>Raw textures and urban vibes for edgy campaigns</p>
+                </div>
+            </div>
+            <div class="space-card">
+                <img src="space3.jpg" alt="Color Play Room">
+                <div class="space-info">
+                    <h3>Color Play Room</h3>
+                    <p>Vibrant backdrops for bold, creative projects</p>
+                </div>
+            </div>
+            <div class="space-card">
+                <img src="space4.jpg" alt="Natural Light Atelier">
+                <div class="space-info">
+                    <h3>Natural Light Atelier</h3>
+                    <p>Floor-to-ceiling windows with perfect north light</p>
+                </div>
+            </div>
+            <div class="space-card">
+                <img src="space5.jpg" alt="Cyclorama Stage">
+                <div class="space-info">
+                    <h3>Cyclorama Stage</h3>
+                    <p>Seamless infinity cove for limitless creativity</p>
+                </div>
+            </div>
+            <div class="space-card">
+                <img src="space6.jpg" alt="Modern Apartment">
+                <div class="space-info">
+                    <h3>Modern Apartment</h3>
+                    <p>Lifestyle setting for authentic brand storytelling</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="catalog-section" id="catalog">
+        <h2 class="section-title">DOWNLOAD OUR CATALOG</h2>
+        <p>Explore all our spaces, amenities, and technical specifications in our comprehensive catalog.</p>
+        <button class="btn catalog-btn">Download Catalog</button>
+    </section>
+    
+    <footer>
+        <div class="footer-col">
+            <h3>LUMIÈRE STUDIO</h3>
+            <p>Bringing creative visions to life through thoughtfully designed spaces.</p>
+        </div>
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#spaces">Spaces</a></li>
+                <li><a href="#catalog">Catalog</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+                <li>123 Creative District</li>
+                <li>New York, NY 10001</li>
+                <li>hello@lumiere.studio</li>
+                <li>+1 (555) 123-4567</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>Follow Us</h3>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Pinterest</a></li>
+                <li><a href="#">Behance</a></li>
+                <li><a href="#">LinkedIn</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
